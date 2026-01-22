@@ -1,0 +1,8 @@
+# Python dependencies for speech_interaction package
+# Install with: pip install -r requirements.txt
+
+sounddevice>=0.4.6
+numpy>=1.20,<1.25
+openai-whisper>=20231117
+coverage>=6.0,<7.5
+
